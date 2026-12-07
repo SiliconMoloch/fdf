@@ -26,6 +26,9 @@ void    key_callback(GLFWwindow* window, int key, int scancode, int action, int 
             case GLFW_KEY_2:
                 (*context).projection_mode = 2;
                 break;
+            case GLFW_KEY_3:
+                (*context).projection_mode = 3;
+                break;
             case GLFW_KEY_W:
                 (*context).camera.position.y += step;
                 break;

@@ -73,6 +73,10 @@ static void compute(t_vect2 *points, const t_context context)
                     points[point_position] =
                         oblique_cavalier_projection(context, grid, point_position);
                     break;
+                case 3:
+                    points[point_position] =
+                        spherical_projection(context, grid, point_position);
+                    break;
                 default:
                     points[point_position] =
                         isometric_projection(context, grid, point_position);
